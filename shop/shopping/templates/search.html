@@ -1,0 +1,45 @@
+{% extends 'index.html' %}
+{% block content %}
+
+<div class="container mt-5">
+<!-- Center Search Bar -->
+<div class="d-flex justify-content-center">
+</div>
+
+<br><br>
+
+<h4 class="text-center display-4">Results for {{ query }}</h4>
+<br>
+<br>
+
+{% if shoes %}
+
+<div class="row justify-content-center">
+
+{% for nike in shoes %}
+<div class="col-md-3 mb-4">
+    <div class="card h-100 nike-card">
+
+        {% if nike.image %}
+        <img src="{{ nike.image.url }}" class="card-img-top" alt="{{ nike.name }}">
+        {% endif %}
+
+        <div class="card-body text-center">
+            <h5 class="name">{{ nike.name }}</h5>
+            <h5 class="price">₹ {{ nike.price }}</h5>
+            <a class="btn btn-dark">Add to cart</a>
+        </div>
+
+    </div>
+</div>
+{% endfor %}
+
+</div>
+
+{% else %}
+<p class="text-center">No products found</p>
+{% endif %}
+
+</div>
+
+{% endblock %}

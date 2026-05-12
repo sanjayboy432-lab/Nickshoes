@@ -1,0 +1,90 @@
+{% extends 'index.html' %}
+{% load static %}
+
+{% block content %}
+
+<style>
+.about-section{
+    padding:60px 0;
+}
+
+.about-title{
+    font-size:40px;
+    font-weight:bold;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.about-text{
+    font-size:18px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+.feature-box{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0px 3px 10px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.feature-box:hover{
+    transform:translateY(-5px);
+}
+</style>
+
+<!-- About Section -->
+<section class="about-section">
+<div class="container">
+
+<h2 class="about-title">About Our Nike Shoes Store</h2>
+
+<p class="about-text">
+Welcome to our Nike Shoes online store. Our website allows customers to explore a wide
+variety of stylish and comfortable Nike footwear. Users can easily browse different
+categories such as running shoes, sports shoes, and casual shoes.
+</p>
+
+<p class="about-text">
+The website is designed with a simple and user-friendly interface so customers can
+quickly view product images, prices, and details. This web application is built using
+modern technologies to provide fast performance and responsive design for both
+mobile and desktop users.
+</p>
+
+</div>
+</section>
+
+<!-- Features -->
+<section class="pb-5">
+<div class="container">
+<div class="row g-4 text-center">
+
+<div class="col-md-4">
+<div class="feature-box">
+<h4>Quality Shoes</h4>
+<p>Explore premium quality Nike shoes designed for comfort and performance.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-box">
+<h4>Easy Shopping</h4>
+<p>Browse products easily and find your favorite shoes quickly.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-box">
+<h4>Responsive Design</h4>
+<p>Our website works smoothly on mobile, tablet, and desktop devices.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+{% endblock %}
